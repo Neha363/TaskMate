@@ -1,66 +1,48 @@
-# TaskMate – To-Do List Web Application
+# TaskMate – To-Do List Application
 
-## 1. Project Description
+## Project Description
+TaskMate is a simple and user-friendly To-Do List web application developed using Google AI Studio and Supabase. It helps users organize and manage their daily tasks, including personal activities, college coursework, and work assignments.
 
-TaskMate is a user-friendly To-Do List web application developed to help users organize and manage their daily activities efficiently.
-
-It allows users to manage personal errands, college assignments, and work-related tasks in one place. The application provides a clean and simple interface with secure authentication and cloud-based data storage.
-
-## 2. Technologies Used
-
+## Technologies Used
 - React.js
-- JavaScript
+- TypeScript
+- Vite
+- Supabase
 - HTML
 - CSS
-- Supabase
 - Google AI Studio
-- Git and GitHub
 
-## 3. Features
-
+## Features
 - User Registration and Login
-- Secure User Authentication
-- Add New Tasks
-- View and Manage Tasks
-- Organize Tasks into Categories
-- Set Task Priorities (Low, Medium, High)
-- Set Due Dates for Tasks
-- Mark Tasks as Completed
-- Store Tasks in Supabase Database
-- User-specific Task Management
+- Add new tasks
+- View all tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as completed
+- Organize tasks by category
+- Set task priorities
+- Store tasks securely using Supabase
 
-## 4. Execution Instructions
+## Installation and Execution
 
-Follow these steps to run the project locally:
+1. Clone the repository:
+   `git clone https://github.com/Neha363/TaskMate.git`
 
-**Step 1:** Clone the repository.
+2. Navigate to the project folder:
+   `cd TaskMate`
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+3. Install dependencies:
+   `npm install`
 
-**Step 2:** Open the project folder in Visual Studio Code.
+4. Configure the Supabase environment variables using the `.env.example` file.
 
-**Step 3:** Install the dependencies.
+5. Start the development server:
+   `npm run dev`
 
-```bash
-npm install
-```
+6. Open the local URL displayed in the terminal.
 
-**Step 4:** Configure your Supabase project URL and publishable key using the required environment variables.
+## Database
+Supabase is used for authentication and database storage.
 
-**Step 5:** Start the development server.
-
-```bash
-npm run dev
-```
-
-**Step 6:** Open the local URL displayed in the terminal, usually:
-
-```text
-http://localhost:5173
-```
-
-## 5. Conclusion
-
-TaskMate provides an easy and organized way to manage daily tasks. It helps users stay productive by keeping their personal, academic, and work activities organized in one application.
+## Project Name
+TaskMate – Organize Every Day with Quiet Clarity.
